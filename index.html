@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Preview website for Northern Delicious, a Chinese restaurant at LG01/1 Janefield Drive, Bundoora.">
+<title>Northern Delicious · Bundoora, Melbourne</title>
+<style>
+
+
+
+:root{--bg:#f6f4ef;--ink:#1c1c1c;--muted:#5c5a55;--card:#fff;--line:#e6e1d6;--brand:#1f4d3a;--brand2:#c4a46a;--hero:#16382b;--heroink:#f7f4ec}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1080px,calc(100% - 32px));margin:0 auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:.01em}
+.brand img{height:42px;width:auto;border-radius:6px}
+.nav nav{display:flex;gap:16px;align-items:center;font-size:14px}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 18px;text-decoration:none;font-weight:650;border:1px solid transparent}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-light{background:#fff;color:var(--brand)}
+.hero{background:var(--hero);color:var(--heroink);padding:42px 0 48px}
+.hero-grid{display:grid;gap:28px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:12px;opacity:.8;margin:0 0 10px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.05;margin:0 0 14px;letter-spacing:-.03em}
+.lead{font-size:18px;max-width:38rem;margin:0 0 22px;opacity:.92}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.hero img.photo{width:100%;border-radius:18px;object-fit:cover;max-height:460px}
+.rating{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 12px;font-size:14px;margin-bottom:14px}
+section{padding:56px 0}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:0 0 24px;max-width:40rem}
+.grid{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted)}
+.svc img{width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.reviews{display:grid;gap:14px}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+blockquote p{margin:0 0 10px;font-size:17px}
+blockquote footer{color:var(--muted);font-size:14px}
+.stars{color:#c5922c;letter-spacing:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:14px}
+.contact{display:grid;gap:16px}
+.contact a{color:var(--brand);font-weight:650}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery img{width:100%;height:180px;object-fit:cover;border-radius:12px}
+footer.site{padding:28px 0 96px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.preview{margin-top:8px;font-size:12px;opacity:.8}
+.dock{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);border-top:1px solid var(--line);z-index:30}
+.dock a{flex:1}
+.split{display:grid;gap:22px;align-items:center}
+@media(min-width:800px){
+  .hero-grid,.split{grid-template-columns:1.1fr .9fr}
+  .grid.three{grid-template-columns:repeat(3,1fr)}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .gallery img{height:220px}
+  .dock{display:none}
+  footer.site{padding-bottom:36px}
+  .contact{grid-template-columns:1fr 1fr}
+}
+@media(max-width:799px){
+  .nav nav a:not(.btn){display:none}
+}
+
+.logo-plate{background:#111;padding:8px 10px;border-radius:8px}
+
+:root{--bg:#f4f4f2;--ink:#161616;--muted:#5b5b57;--card:#fff;--line:#e4e2dc;--brand:#b42318;--hero:#141414;--heroink:#f7f5f2}
+.nav nav a.btn-primary{color:#fff}
+.btn{white-space:nowrap}
+
+:root{--bg:#fbf6f1;--ink:#261a16;--muted:#6b564d;--line:#eedfd4;--brand:#a3261d;--hero:#5c1410;--heroink:#fff5ee}.nav nav a.btn-primary{color:#fff}
+.wordmark{font-weight:800;font-size:20px;letter-spacing:-.01em}
+.heroart{border-radius:18px;min-height:260px;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16)}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.menu{width:100%;border-collapse:collapse}
+.menu td{padding:10px 0;border-bottom:1px solid var(--line)}
+.menu td:last-child{text-align:right;font-weight:650;white-space:nowrap}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><span class="wordmark">Northern Delicious</span></a>
+  <nav>
+    <a href="#menu">Dishes</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+    <a class="btn btn-primary" href="tel:0394685437">Call</a>
+  </nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="kicker">LG01/1 Janefield Drive, Bundoora</p>
+    <div class="rating"><span class="stars">★★★★☆</span> 4.4 from 330 Google reviews</div>
+    <h1>Chinese restaurant in Bundoora</h1>
+    <p class="lead">Northern Delicious (馨雅食府) is a Chinese restaurant at LG01/1 Janefield Drive, Bundoora, serving Cantonese, Shanghainese and Sichuan dishes.</p>
+    <div class="actions">
+      <a class="btn btn-light" href="tel:0394685437">Call (03) 9468 5437</a><a class="btn btn-ghost" href="https://www.facebook.com/NorthernDeliciousMelbourne" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <div class="heroart"><div><div style="font-size:40px;font-weight:800;letter-spacing:-.02em">Northern Delicious</div><div style="font-size:26px;margin-top:6px">馨雅食府</div><div style="margin-top:14px;opacity:.85">Chinese restaurant · Bundoora</div></div></div>
+</div></section>
+<section id="menu"><div class="wrap"><h2>Dishes customers mention</h2><p class="sub">Dishes named by customers in Google reviews.</p><div class="grid three"><article class="card"><h3>Roast duck</h3><p>Roast duck and Peking duck, which comes with stir fry shredded duck noodles and duck tofu soup.</p></article><article class="card"><h3>Cumin lamb</h3><p>Stir-fried cumin lamb with vegetables.</p></article><article class="card"><h3>Hotpot</h3><p>Tofu crispy pork hotpot and beef brisket hotpot.</p></article></div><div class="chips" style="margin-top:18px"><span class="chip">Soups</span><span class="chip">Sizzling plates</span><span class="chip">Fried rice</span><span class="chip">Dumplings</span></div></div></section>
+<section id="reviews" style="background:#fff"><div class="wrap">
+  <h2>Google reviews</h2>
+  <p class="sub">4.4 stars from 330 Google reviews. Quotes below are from reviews shown on Google Maps.</p>
+  <div class="reviews">
+    <blockquote><div class="stars">★★★★★</div><p>“Awesome Authentic Chinese food. Fresh flavours, hearty taste and well balanced profile.”</p><footer>Prateek Ghosh · a month ago</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“Fantastic Chinese food &amp; great service here! Everything is fresh &amp; full of flavour.”</p><footer>K. W. · 9 months ago</footer></blockquote><blockquote><div class="stars">★★★★★</div><p>“Had Peking Duck there a few times, always loved that dish.”</p><footer>Chik Daryn · a year ago</footer></blockquote>
+  </div>
+</div></section>
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2>Contact</h2>
+    <p class="sub">LG01/1 Janefield Dr, Bundoora VIC 3083</p>
+    <p><a href="tel:0394685437">(03) 9468 5437</a><br>
+    <a href="https://www.facebook.com/NorthernDeliciousMelbourne" target="_blank" rel="noopener">Facebook: Northern Delicious</a></p>
+  </div>
+  <div class="card">
+    <h3>Visit</h3><p>Northern Delicious 馨雅食府<br>LG01/1 Janefield Dr, Bundoora VIC 3083</p><p><a class="btn btn-primary" href="tel:0394685437">Call (03) 9468 5437</a></p>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+  <div>Northern Delicious · LG01/1 Janefield Dr, Bundoora VIC 3083</div>
+  <div class="preview">Preview site designed by melbweb</div>
+</div></footer>
+<div class="dock">
+  <a class="btn btn-primary" href="tel:0394685437">Call (03) 9468 5437</a><a class="btn btn-light" href="https://www.facebook.com/NorthernDeliciousMelbourne">Facebook</a>
+</div>
+</body>
+</html>
